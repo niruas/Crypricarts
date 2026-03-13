@@ -1,0 +1,622 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptic arts</title>
+    <link rel="icon" type="image/x-icon" href="logo/favicon.ico">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="queer1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="logo/logoname.png" alt="">
+        </div>
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#service">services</a></li>
+         
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#contact">contact us</a></li>
+            <li><a href="#" onclick=showSidebar()><i class="fa-solid fa-bars"></i></a></li>
+        </ul>
+    </header>
+    <div class="sidebar">
+        <ul>
+            <li id="exit" onclick=hideSidebar()><i class="fa-solid fa-x"></i></li>      
+            <li><a href="#home">home</a></li>
+            <li><a href="#service">services</a></li>
+          
+            <li><a href="#gallery">Portfolio</a></li>
+            <li><a href="#contact">contact us</a></li>
+        </ul>
+    </div>
+    <div class="home" id="home">
+        <div class="slides">
+            <input type="radio" name="radio-btn" id="radio1">
+            <input type="radio" name="radio-btn" id="radio2">
+            <input type="radio" name="radio-btn" id="radio3">
+            <input type="radio" name="radio-btn" id="radio4">
+            <!-- slide images -->
+            <div class="slide first">
+    <img src="images/homepage/homepage1.png" alt="Image 1">
+</div>
+
+<div class="slide">
+    <video autoplay muted loop playsinline>
+        <source src="images/homepage/homepage2.mp4" type="video/mp4">
+    </video>
+</div>
+
+<div class="slide">
+    <img src="images/homepage/homepage3.png" alt="Image 3">
+</div>
+
+<div class="slide">
+    <video autoplay muted loop playsinline>
+        <source src="images/homepage/homepage4.mp4" type="video/mp4">
+    </video>
+</div>
+            <!-- automatic navigation -->
+            <div class="navigation-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+                <div class="auto-btn4"></div>
+            </div>
+        </div>
+        <!-- manual navigation -->
+        <div class="navigation-manual">
+            <label for="radio1" class="manual-btn"></label>
+            <label for="radio2" class="manual-btn"></label>
+            <label for="radio3" class="manual-btn"></label>
+            <label for="radio4" class="manual-btn"></label>
+        </div>
+        <div class="heading">
+            <h1>UNVEILING CREATIVITY</h1>
+            <h3>Redefining Possibilities</h3>
+        </div>
+        <div class="link">
+            <a class="first" href="https://www.facebook.com/profile.php?id=100093581182743" target="_blank">visit us on <i class="fa-brands fa-facebook" style="color: #390000;"></i></button>
+            <a class="second" href="#contact">Contact us</a>
+        </div>
+        <div class="spinner">
+            <div class="spin1"></div>
+            <div class="spin2"></div>
+            <div class="spin3"></div>
+            <div class="spin4"></div>
+        </div>
+    </div>
+        
+        
+    <div class="service" id="service">
+        <div class="bg">
+            <img src="images/services/corner ornaments.png" alt="">
+        </div>
+        <div class="service-title">CHOOSE FROM OUR <span style="color: #ff0000;">SERVICES</span></div>
+        <div class="carousel">
+            <i class="arrow left bkbtn" id="bkbtn"></i>    
+        
+
+                <div class="wrapper">
+                    <!------------------------------------ card 1 ------------------------------------>
+                    <div class="card-list">
+                        <!-- slide 1 -->
+                        <div class="card-item" style="background-image: url(images/services/logo.png);">
+                            <div class="card-des">
+                                <h3>LOGO DESIGN</h3>
+                                <ul>
+                                    <li>STARTING AT ₱1500
+                                       
+                                       <a></a>
+                                        <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+<br>
+<a href=https://www.canva.com/design/DAHChk9V0T4/xEbqS0uMEqh048bBGc1QRw/view?utm_content=DAHChk9V0T4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf46c2aa5a8
+target="_blank" class="btn">My Artwork
+</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 2 -->
+                        <div class="card-item" style="background-image: url(images/services/brand\ idn.png);">
+                            <div class="card-des">
+                                <h3>BRAND IDENTITY PACKAGES </h3>
+                                <ul>
+                                    <li>STARTING AT ₱4,500</li>
+                                     <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHCg_FKsjA/tOGXJVL1OAuew_CV1gp0vA/view?utm_content=DAHCg_FKsjA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h89e3e26439 target="_blank" class="btn">
+  My Artwork
+</a>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 3 -->
+                        <div class="card-item" style="background-image: url(images/services/social\ media\ graphics.png);">
+                            <div class="card-des">
+                                <h3>SOCIAL MEDIA GRAPHICS</h3>
+                                <ul>
+                                    <li>STARTING AT ₱5,000</li>
+                                      <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHCgwOSK2Y/Btg1RxxX8n2qzagWWFb6Iw/view?utm_content=DAHCgwOSK2Y&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfe28408224 target="_blank" 
+class="btn">My Artwork
+</a>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 4 -->
+                        <div class="card-item" style="background-image: url(images/services/3d.png);">
+                            <div class="card-des">
+                                <h3>3d Character design
+                                    /Graphics</h3>
+                                <ul>
+                                    <li>STARTING AT ₱3,000</li>
+                                    <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChGz7030/riMgli19dXmXHh7j-uZCDQ/view?utm_content=DAHChGz7030&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfabfc25d12 target="_blank" 
+class="btn">My Artwork
+</a>
+      
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!------------------------------------ card 2 ------------------------------------>
+                    <div class="card-list">
+                        <!-- slide 1 -->
+                        <div class="card-item" style="background-image: url(images/services/ads.png);">
+                            <div class="card-des">
+                                <h3>COMMERCIAL ADVERTISING </h3>
+                                <ul>
+                                    <li>STARTING AT ₱5,000</li>
+                                    <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://drive.google.com/drive/folders/1YYl6Gze5_RFjNBhsO2jghWVQ5LbcE4mW?usp=sharing target="_blank" 
+class="btn">My Artwork
+</a>
+      
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 2 -->
+                        <div class="card-item" style="background-image: url(images/services/photo\ editing.png);">
+                            <div class="card-des">
+                                <h3>PHOTO EDITING</h3>
+                                <ul>
+                                    <li>STARTING AT ₱500</li>
+                                       <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChSk_gF8/3RIK0Tvrq1vxMXkJZVyuoQ/view?utm_content=DAHChSk_gF8&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h0e90f549bf target="_blank" 
+class="btn">My Artwork
+</a>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 3 -->
+                        <div class="card-item" style="background-image: url(images/services/restore.png);">
+                            <div class="card-des">
+                                <h3>PHOTO RESTORATION
+                                    /ENHANCE</h3>
+                                    <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChXZYTRs/Gps4qGYv7BJTnNU6fx9fZw/view?utm_content=DAHChXZYTRs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h48c8a60127 target="_blank" 
+class="btn">My Artwork
+</a>
+                                    
+                            </div>
+                        </div>
+                        <!-- slide 4 -->
+                        <div class="card-item" style="background-image: url(images/services/marketing\ mat.png);">
+                            <div class="card-des">
+                                <h3>MARKETING MATERIALS</h3>
+                                  <BR>
+                                     <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChB0qRiA/03nXnnPVABleUC8jpzn79A/view?utm_content=DAHChB0qRiA&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h51c4e52484 target="_blank" 
+class="btn">My Artwork
+</a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <!------------------------------------ card 3 ------------------------------------>
+                    <div class="card-list">
+                        <!-- slide 1 -->
+                        <div class="card-item" style="background-image: url(images/services/clothing.png);">
+                            <div class="card-des">
+                                <h3>CLOTHING COSTUMIZED DESIGN</h3>
+                                                                    <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChi_Bvfs/fZ2cat6oR4_oK6C4P86IGw/view?utm_content=DAHChi_Bvfs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haacf7b4783 target="_blank" 
+class="btn">My Artwork
+</a>
+
+                            </div>
+                        </div>
+                        <!-- slide 2 -->
+                        <div class="card-item" style="background-image: url(images/services/packaging.png);">
+                            <div class="card-des">
+                                <h3>PACKAGING DESIGN</h3>
+
+                            </div>
+                        </div>
+                        <!-- slide 3 -->
+                        <div class="card-item" style="background-image: url(images/services/illustration.png);">
+                            <div class="card-des">
+                                <h3>CUSTOM ILLUSTRATION</h3>
+                                <ul>
+                                    <li>STARTING AT ₱500</li>
+                                    <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://www.canva.com/design/DAHChnmqApY/bc0g09B5ZBA-RGYg4bfK1A/view?utm_content=DAHChnmqApY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hc5275e880a target="_blank" 
+class="btn">My Artwork
+</a>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 4 -->
+                        <div class="card-item" style="background-image: url(images/services/campaign.png);">
+                            <div class="card-des">
+                                <h3>PRINT ADS CAMPAIGN</h3>
+                                <ul>
+                                    <li>STARTING AT ₱10,000</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!------------------------------------ card 4 ------------------------------------>
+                    <div class="card-list">
+                        <!-- slide 1 -->
+                        <div class="card-item" style="background-image: url(images/services/videoediting.png);">
+                            <div class="card-des">
+                                <h3>VIDEO EDITING</h3>
+                                <ul>
+                                    <li>STARTING AT ₱5,000</li>
+                                     <style>
+.btn {
+  display: inline-block;
+  background-color: #690101;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+</style>
+
+<a href=https://drive.google.com/drive/folders/1YYl6Gze5_RFjNBhsO2jghWVQ5LbcE4mW?usp=sharing target="_blank" 
+class="btn">My Artwork
+</a>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 2 -->
+                        <div class="card-item" style="background-image: url(images/services/exterior\ n\ interior.png);">
+                            <div class="card-des">
+                                <h3>EXTERIOR/
+                                    INTERIOR VISUALIZATION</h3>
+                                <ul>
+                                    <li>STARTING AT ₱6,000</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 3 -->
+                        <div class="card-item" style="background-image: url(images/services/presentation.png);">
+                            <div class="card-des">
+                                <h3>PRESENTATION DESIGN</h3>
+                                <ul>
+                                    <li>STARTING AT ₱500</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- slide 4 -->
+                        <div class="card-item" style="background-image: url(images/services/hair\ and\ make\ up.png);">
+                            <div class="card-des">
+                                <h3>Color Correction</h3>
+
+                            </div>
+                        </div>
+                    </div>
+                        <!------------------------------------ card 5 ------------------------------------>
+                    
+                            <!-- slide 2 -->
+                        
+                            <!-- slide 3 -->
+                        
+                            <!-- slide 4 -->
+                            
+                        <!------------------------------------ card 6 ------------------------------------>
+                    
+                            <!-- slide 2 -->
+                            
+                            <!-- slide 4 -->
+                        
+                    
+                        <!------------------------------------ card 7 ------------------------------------>
+                        
+                            <!-- slide 2 -->
+                        
+                            <!-- slide 3 -->
+                 
+                                </ul>
+                            </div>
+                            <i class="arrow right frbtn" id="frbtn"></i>
+                        </div>
+                    </div>
+                
+                </div>
+                
+
+        </div>
+    </div>
+
+    <div align="center">
+        <!-- Intro Text -->
+        <div>
+            <p style="font-size: 40px; font-weight: bold;">Portfolio</p>
+        </div>
+
+    <div class="gallery" id="gallery">
+        <div class="flexmain">
+            <div class="flexsub">
+                <div class="sub">
+                    <div class="img1">
+                        <img src="images/services/mr/1.png" alt="1">
+                    </div>
+                    <div class="subsub">
+                        <div class="img2">
+                            <img src="images/services/mr/2.png" alt="2">
+                        </div>
+                        <div class="img2">
+                            <img src="images/services/mr/3.png" alt="3">
+                        </div>
+                    </div>
+                </div>
+                <div class="img3">
+                    <img src="images/services/mr/4.png" alt="4">
+                </div>
+            </div>
+            <div class="flexsub">
+                <div class="img4">
+                    <img src="images/services/mr/5.png" alt="5">
+                </div>
+                <div class="img4">
+                    <img src="images/services/mr/6.png" alt="6">
+                </div>
+            </div>
+
+            <br>
+            <br>
+            <br>
+                    
+        </div>
+
+        </div>
+
+    
+        </div>
+    </div>
+
+<br>
+<br>
+<p style="font-size: 40px; font-weight: bold; text-align: center;">
+  creative Showcase 
+</p>
+
+<div class="details" id="inclusion">
+<div class="inclusion">
+<div class="inclu-details wed">
+    <div class="slider">
+        <i class="arrow left bkbtn" id="back1"></i>
+        <div class="inclu-items">
+            <img src="images/detail/wedding/1.png" alt="1">
+            <img src="images/detail/wedding/2.png" alt="2">
+            <img src="images/detail/wedding/3.png" alt="3">
+            <img src="images/detail/wedding/4.png" alt="4">
+            <img src="images/detail/wedding/5.png" alt="5">
+        </div>
+        <i class="arrow right frbtn" id="forward1"></i>
+    </div>
+</div>
+<div class="inclu-details debut">
+    <h3>BRAND IDENTITY</h3>
+    <div class="slider">
+        <i class="arrow left bkbtn" id="back2"></i>
+        <div class="inclu-items inclu2">
+            <img src="images/detail/debut/1.png" alt="1">
+            <img src="images/detail/debut/2.png" alt="2">
+            <img src="images/detail/debut/3.png" alt="3">
+            <img src="images/detail/debut/4.png" alt="4">
+            <img src="images/detail/debut/5.png" alt="5">
+            <img src="images/detail/debut/6.png" alt="6">
+            <img src="images/detail/debut/7.png" alt="7">
+            <img src="images/detail/debut/8.png" alt="8">
+            <img src="images/detail/debut/9.png" alt="9">
+            <img src="images/detail/debut/10.png" alt="10">
+            <img src="images/detail/debut/11.png" alt="11">
+        </div>
+        <i class="arrow right frbtn" id="forward2"></i>
+    </div>
+</div>
+<div class="inclu-details baptismal">
+    <h3>GRAPHICS DESIGN/MARKETING MATERIALS/COSTUMIZED SHIRT/PHOTO EDITING</h3>
+    <div class="slider">
+        <i class="arrow left bkbtn" id="back3"></i>
+        <div class="inclu-items inclu3">
+            <img src="images/detail/baptismal/1.png" alt="1">
+            <img src="images/detail/baptismal/2.png" alt="2">
+            <img src="images/detail/baptismal/3.png" alt="3">
+        </div>
+        <i class="arrow right frbtn" id="forward3"></i>
+    </div>
+</div>
+<div class="inclu-details adult">
+    <h3>LOGO</h3>
+    <div class="slider">
+        <i class="arrow left bkbtn" id="back4"></i>
+        <div class="inclu-items inclu4">
+            <video src="images/detail/adult/1.mp4" controls></video alt="1">>  
+            <video src="images/detail/adult/2.mp4" controls></video alt="2">> 
+            <video src="images/detail/adult/3.mp4" controls></video alt="3">>
+        </div>
+        <i class="arrow right frbtn" id="forward4"></i>
+    </div>
+
+</div>
+<div class="inclu-details corporate">
+    <h3>VIDEO EDITING SAMPLE</h3>
+    <div class="slider">
+        <i class="arrow left bkbtn" id="back6"></i>
+        <div class="inclu-items inclu6">
+            <img src="images/detail/corporate/1.png" alt="1">
+            <img src="images/detail/corporate/2.png" alt="2">
+            <img src="images/detail/corporate/3.png" alt="2">
+        </div>
+        <i class="arrow right frbtn" id="forward6"></i>
+    </div>
+<div style="text-align: center;">
+  <a href="https://drive.google.com/drive/folders/11TGv4G3UUbGZZgUtyRbGOg2_01fJeWs7" style="font-size: 40px; font-weight: bold; text-decoration: none; color: rgb(255, 255, 255);">
+    click here for more info
+  </a>
+</div>
+
+
+<br>
+<br>
+    <div class="contact" id="contact">
+        <img src="images/contact/contactbg.jpg" alt="Contact Background">
+        <div class="contents">
+            <h1>CONTACT US</h1>
+            <hr>
+            <p>MESSAGE US</p>
+            <a class="blue" href="https://www.facebook.com/messages/t/106526355821277"><i class="fa-brands fa-facebook-messenger"></i> FACEBOOK</a>
+            <p>OR ON</p>
+            <a href="https://www.instagram.com/p/C2fg4sbP6lD/?utm_source=ig_web_button_share_sheet"><i class="fa-brands fa-google"></i> INSTAGRAM</a>
+        </div>
+    </div>
+
+    <script>
+        function showSidebar() {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+
+        function hideSidebar() {
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+    <script src="caro.js"></script>
+    <script src="script.js"></script>
+    <script src="java.js"></script>
+</body>
+</html>
